@@ -36,9 +36,10 @@ There is no write operation on the above queries`\. To check the query results r
 `#print '''SELECT * FROM lineLayer WHERE  ''' `
 
 ***
-
+```bash
 Database connectivity:
 	* sudo -u postgres createuser -P  `	USER_NAME`
 	* sudo -u postgres createdb -O  `USER_NAME` `DATABASE_NAME` 
 	* sudo -u postgres psql -c "CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology;" `DATABASE_NAME`
 	* psql -h localhost -U `USER_NAME` `DATABASE_NAME`
+```

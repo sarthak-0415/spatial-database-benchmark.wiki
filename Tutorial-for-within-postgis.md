@@ -32,7 +32,7 @@ This tutorial is divided into two sections-
 
 ***
 
-There is no write operation on the above queries`\. To check the query results remove the following comment in `within.py` :
+There is no write operation on the above queries. To check the query results remove the following comment in `within.py` :
 `#print '''SELECT * FROM lineLayer WHERE  ''' `
 
 ***

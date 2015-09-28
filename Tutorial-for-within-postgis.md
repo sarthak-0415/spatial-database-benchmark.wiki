@@ -1,7 +1,6 @@
-# This is the tutorial to develop and run test cases for within query in postgis.
-
-This tutorial is divided into two sections-
-***
+####_This is the tutorial to develop and run test cases for within query in postgis._
+ 
+######This tutorial is divided into two sections-
 
 1. Creating the test case.
 2. Running them on PostGIS to get the query execution time.
@@ -10,7 +9,7 @@ This tutorial is divided into two sections-
 
 ## Part 1 :
 
-### Assumptions/Notes:
+##### Assumptions/Notes:
 1. In this we are assuming that you have running postgres/postgis on your computer and the database and has postgis extension.
 2. You simply have to run `within.sh` and it will ask you size of both layers:
 	a. The fisrt layer is the number of rows of lines you want in the layer.
@@ -18,7 +17,7 @@ This tutorial is divided into two sections-
 3. We are writting all the queries in a single file and execute that file on the sql console and record the time for just within query without any read and write operation.
 
 
-### Flow of data:
+##### Flow of data:
 1. `misc.txt` contains the queries to drop and recreate the geometry tables in the database.
 2. `line_insert.py`(`line_output.txt`) and `box_insert.py`(`box_output.txt`) will create temp files with the sql queries to store those geometries in the database.
 3. The `within.sh` also asks whether want to index the datasets or, `1` for yes and `0` otherwise. The index queries are stored in `index.txt`.
